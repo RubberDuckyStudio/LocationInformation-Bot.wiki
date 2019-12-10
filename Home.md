@@ -7,3 +7,5 @@ Welcome to the LocationInformation-Bot wiki!
 	"latitude":"37.3861",
 	"longitude":"-122.084"
 }
+ 
+https://www.geeksforgeeks.org/parse-json-java/
